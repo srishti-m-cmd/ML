@@ -132,9 +132,9 @@ ML/
 
 ## 👩‍💻 Author
 
-**Srishti**  
+**Srishti K R**  
 Computer Science Engineering Student  
-Bahubali Engineering College
+
 
 ---
 
